@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Layout Website</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: #ddd;
+        }
+
+        /* HEADER */
+        .header {
+            background-color: #ccc;
+            text-align: center;
+            padding: 30px;
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            background: linear-gradient(to right, purple, blue);
+            padding: 10px;
+        }
+
+        .navbar a {
+            color: white;
+            margin-right: 20px;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        /* IMAGE SLIDER (RGB KELAP-KELIP) */
+        .slider {
+            text-align: center;
+            padding: 60px;
+            font-size: 20px;
+            font-weight: bold;
+            animation: rgbGlow 3s infinite;
+        }
+
+        @keyframes rgbGlow {
+            0%   { background-color: red; }
+            25%  { background-color: green; }
+            50%  { background-color: blue; }
+            75%  { background-color: magenta; }
+            100% { background-color: yellow; }
+        }
+
+        /* CONTENT */
+        .container {
+            display: flex;
+            margin: 20px;
+        }
+
+        .content {
+            flex: 3;
+            background-color: #eee;
+            padding: 20px;
+            margin-right: 10px;
+        }
+
+        .sidebar {
+            flex: 1;
+            background-color: #eee;
+            padding: 20px;
+        }
+
+        h3 {
+            margin-top: 0;
+        }
+
+        
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <div class="header">Informasi</div>
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+        <a href="#">HOME</a>
+        <a href="portofolio.html">PORTOFOLIO</a>
+        <a href="https://www.youtube.com/watch?v=msHKB_L8tXo">YOUTUBE</a>
+    </div>
+
+
+    <div class="slider">
+        <td class="logo" rowspan="2" width="30%">
+                <img src="tsuihousha-v_gamabar_jepang-removebg-preview.png" alt="Logo">
+                <img src="WhatsApp Video 2026-03-29 at 16.52.51.gif" alt="Logo">
+                <img src="gambar_jepang111-removebg-preview.png" alt="Logo">
+            </td>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="container-gambar">
+        
+        <div class="content">
+            <h3>PRAKTEK PEMROGRAMAN WEB</h3>
+            <small>TUJUAN : Melatih Mahasiswa dalam membuat web</small>
+            <h4>Materi Pembelajaran CSS</h4>
+            <p>
+                Cascading Style Sheets (CSS) adalah bahasa stylesheet yang digunakan 
+                untuk mendesain dan mengatur tampilan halaman web yang ditulis dalam HTML.
+                CSS memungkinkan programmer untuk memisahkan konten (HTML) dari presentasi (style).
+            </p>
+        </div>
+
+        <div class="kategori">
+            <img src="WhatsApp Image 2026-03-29 at 16.52.51.jpeg" style="width:150px; border-radius:0%;">">
+            <img src="WhatsApp Image 2026-03-29 at 16.52.511111.jpeg" width="10%">
+
+            <h3>KATEGORI</h3>
+            <ol>
+            <li><a href="Form Pendaftaran.html">Form Pendaftaran</a></li>
+            <li><a href="https://www.youtube.com/watch?v=WGI6pmZshkk&list=RDWGI6pmZshkk&start_radio=1">Takterasa Dah Besar</a></li>
+            <li><a href="https://www.youtube.com/watch?v=ch1ZI3uu5X4">Pria Solo</a></li>
+            </ol>
+        </div>
+
+    </div>
+    <div class="desain-aesthetic">
+        <h3>Informasi Tambahan</h3>
+        <p>Hidup Memang susah tapi ada sesuatu yang harus di kejar jadilah manusia yang kuat. <li><a href="https://www.youtube.com/watch?v=UTg_Cw9LxDQ">Terimakasih sudah bertahan</a></li></p>
+    </div>
+</body>
+ >
+
+</body>

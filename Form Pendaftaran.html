@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Form Identitas Mahasiswa</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #e5e5e5;
+        text-align: center;
+    }
+
+    .container {
+        width: 700px;
+        margin: 30px auto;
+        background: yellow;
+        border: 3px solid #777;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+    th, td {
+        border: 2px solid #777;
+        padding: 10px;
+    }
+
+    th {
+        background: yellow;
+        font-size: 18px;
+        font-weight: bold;
+    }
+
+    .header {
+        text-align: center;
+        padding: 10px;
+    }
+
+    .logo img {
+        width: 120px;
+        display: block;
+        margin: 0 auto;
+    }
+
+    .submit-btn {
+        background: #4CAF50;
+        color: white;
+        padding: 10px 25px;
+        border: none;
+        cursor: pointer;
+        border-radius: 5px;
+        font-size: 16px;
+    }
+
+    .submit-btn:hover {
+        background: #45a049;
+    }
+
+</style>
+</head>
+<body>
+
+<a href="image-slider.html">Kembali ke layout</a>
+
+<div class="container">
+    <table>
+        <tr>
+            <td class="logo" rowspan="2" width="30%">
+                <img src="WhatsApp_Image_2026-03-12_at_08.52.40-removebg-preview.png" alt="Logo">
+            </td>
+            <td class="header">
+                <h2>FORM IDENTITAS MAHASISWA</h2>
+                <p>SILAHKAN ISI LENGKAP DATA DIRI ANDA !!</p>
+            </td>
+        </tr>
+    </table>
+
+    <table>
+        <tr>
+            <th>Label</th>
+            <th>Input</th>
+        </tr>
+
+        <tr>
+            <td>Nama</td>
+            <td><input type="text" style="width:95%; padding:8px;"></td>
+        </tr>
+
+        <tr>
+            <td>Email</td>
+            <td><input type="email" style="width:95%; padding:8px;"></td>
+        </tr>
+
+        <tr>
+            <td>Jenis Kelamin</td>
+            <td>
+                <select style="width:98%; padding:8px;">
+                    <option>Pilih</option>
+                    <option>Laki-laki</option>
+                    <option>Perempuan</option>
+                </select>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Alamat</td>
+            <td><input type="text" style="width:95%; padding:8px;"></td>
+        </tr>
+
+        <tr>
+            <td>Kota</td>
+            <td><input type="text" style="width:95%; padding:8px;"></td>
+        </tr>
+
+        <tr>
+            <td>Kode Pos</td>
+            <td><input type="text" style="width:95%; padding:8px;"></td>
+        </tr>
+
+        <tr>
+            <td>Upload File</td>
+            <td><input type="file"></td>
+        </tr>
+
+        <tr>
+            <td colspan="2" align="center">
+                <button class="submit-btn">Submit</button>
+            </td>
+        </tr>
+    </table>
+</div>
+
+</body>
+</html>
